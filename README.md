@@ -1,2 +1,65 @@
-# Security-Log-Threat-Anayzer
-Project title:  A Hybrid Rule-Based and Machine Learning Framework for Authentication Anomaly Detection and Security Log Analytics.  Repository description: A research-oriented cybersecurity analytics application combining rule-based detection, Isolation Forest anomaly detection, behavioural profiling and interactive security visualisation.
+# Security Log & Threat Intelligence Analyzer
+
+### A Hybrid Rule-Based and Machine Learning Framework for Authentication Anomaly Detection and Security Log Analytics
+
+A research-oriented cybersecurity project exploring hybrid behavioural analytics for identity security monitoring through rule-based indicators and unsupervised machine learning.
+
+## Research Focus
+
+The project investigates how interpretable security rules and machine learning can complement each other to identify unusual authentication and identity-related behaviour.
+
+**Research objectives:**
+- Analyse identity and authentication security events.
+- Develop behavioural features for user activity profiling.
+- Implement rule-based suspicious activity indicators.
+- Apply Isolation Forest for anomaly detection.
+- Combine detection outputs into a hybrid investigation framework.
+- Evaluate detection coverage and method overlap.
+
+## Methodology
+
+1. Dataset acquisition and preprocessing.
+2. Exploratory data analysis and feature engineering.
+3. Rule-based behavioural detection.
+4. Isolation Forest model development.
+5. Hybrid detection and investigation prioritisation.
+6. Evaluation and interactive visualisation.
+
+## Technology Stack
+
+Python · Pandas · NumPy · Scikit-learn · Isolation Forest · Plotly · Streamlit · Google Colab
+
+## Dataset
+
+**IAM-UEBA Dataset:** [Zenodo](https://zenodo.org/records/22871318)
+
+- Approximately 2.18 million original event records.
+- First 300,000 records selected for analysis.
+- Identity, login, session and account-management events.
+
+## Dashboard
+
+The Streamlit application provides:
+- Executive security overview.
+- Authentication and behavioural analytics.
+- Machine learning anomaly analysis.
+- Hybrid detection comparison.
+- Threat investigation and downloadable reports.
+
+## Research Contribution
+
+A hybrid behavioural analytics framework combining transparent rule-based indicators and unsupervised machine learning to support identity security monitoring.
+
+## Limitations
+
+The dataset has no verified ground-truth attack labels. Anomalies are therefore treated as indicators of unusual behaviour, not confirmed cyberattacks. Evaluation focuses on detection coverage and method overlap rather than classification accuracy.
+
+## Author
+
+**Touqeer Fatima** | Software Engineering | Cybersecurity | Data Science
+
+[GitHub Profile](https://github.com/Engr-TouqeerFatima)
+
+## License
+
+MIT License. See [LICENSE](LICENSE). Third-party dataset usage remains subject to its original terms.
