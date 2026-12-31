@@ -18,9 +18,10 @@ st.set_page_config(
     initial_sidebar_state="expanded"
 )
 
-BASE = "/content/security_log_threat_analyzer"
+from pathlib import Path
+BASE = str(Path(__file__).resolve().parent)
 
-EVENTS_PATH = f"{BASE}/data/security_events_processed.csv"
+EVENTS_PATH = f"{BASE}/data/security_events_deployment.csv"
 FEATURES_PATH = f"{BASE}/data/user_behavior_features.csv"
 HYBRID_PATH = f"{BASE}/results/hybrid_detection_results.csv"
 EVALUATION_PATH = f"{BASE}/results/evaluation_summary.csv"
