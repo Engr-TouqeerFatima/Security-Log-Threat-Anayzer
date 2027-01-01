@@ -88,7 +88,8 @@ The dataset has no verified ground-truth attack labels. Anomalies are therefore 
 
 ## Author
 
-**Touqeer Fatima** | Software Engineering | Cybersecurity | Data Science
+**Touqeer Fatima Langah**
+Software Engineer | Data Processing Officer (BS-16)
 
 [GitHub Profile](https://github.com/Engr-TouqeerFatima)
 
