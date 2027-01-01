@@ -3,7 +3,7 @@
 ### 1. Executive Overview
 ![Executive Overview](screenshots/01_Executive_Overview.png)
 
-![Executive Overview Full](screenshots/01_Executive_Overviewfull.png)
+![Full Executive Overview](screenshots/01_Executive_Overviewfull.png)
 
 ### 2. Authentication Analytics
 ![Authentication Analytics](screenshots/02_Authentication_Analytics.png)
@@ -20,7 +20,7 @@
 ![Threat Investigation](<screenshots/06. Threat Investigation.png>)
 
 ### 6. Research & Reports
-![Research and Reports](<screenshots/07. Research & Reports.png>)
+![Research & Reports](<screenshots/07. Research & Reports.png>)
 
 
 
