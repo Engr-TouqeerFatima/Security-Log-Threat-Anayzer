@@ -1,0 +1,5 @@
+Detection Method,Flagged Profiles,Percentage
+Rule-Based,330,7.54
+Isolation Forest,219,5.0
+Hybrid (Either Method),362,8.27
+Both Methods Agree,187,4.27
